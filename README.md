@@ -20,6 +20,8 @@ logger.LogWarning("Eligibility check slow for {Ssn}, retrying with token {Access
 
 It's a from-scratch 2026 rewrite of a design I used in a regulated healthcare environment. No code from that work is included.
 
+> **Not published to NuGet.** This is reference code: clone the repo, or copy the source into your own solution and adapt it.
+
 ## Why
 
 In healthcare and other regulated systems, a single `logger.LogInformation("{@Member}", member)` can copy a Social Security number or a diagnosis into a log store that dozens of people can read and that is kept for years. Reviewing every log call doesn't scale. This library makes the safe behavior the default instead:
